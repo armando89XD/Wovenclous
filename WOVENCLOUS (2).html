@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi deseo de Navidad para Wovencito 🎄</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;
+font-family:Georgia,serif;color:#fff8e9;background:radial-gradient(circle at top,#24734a,#092c20 70%)}
+.wrap{width:min(100%,420px);text-align:center}
+h1{font-size:clamp(27px,8vw,38px);margin:0 0 8px;color:#ffe6a5}
+.sub{margin:0 0 24px;color:#e5f3e8}
+.card{position:relative;width:100%;height:450px;perspective:1200px;cursor:pointer;outline:none}
+.inside{position:absolute;inset:0;border:2px solid #d8b45b;border-radius:18px;background:#fff8e9;color:#63251e;
+padding:25px 22px;display:flex;flex-direction:column;justify-content:center;align-items:center;
+box-shadow:0 18px 45px #0006}
+.inside h2{color:#a51f2a;font-size:29px;margin:8px}
+.inside p{font-size:17px;line-height:1.6;margin:9px 0}
+.game{font-size:24px;font-weight:bold;color:#a51f2a;margin:8px 0}
+.front{position:absolute;inset:0;border:3px double #e5c36e;border-radius:18px;
+background:linear-gradient(145deg,#b6202c,#74121c);display:flex;flex-direction:column;
+align-items:center;justify-content:center;padding:25px;transform-origin:left center;
+transition:transform 1s ease;backface-visibility:hidden;box-shadow:0 18px 45px #0007}
+.front:before{content:"";position:absolute;inset:12px;border:1px solid #e7c978;border-radius:11px;pointer-events:none}
+.front .tree{font-size:75px;margin-bottom:10px}
+.front h2{font-size:32px;margin:5px;color:#ffe6a5}
+.front p{font-size:16px;color:#fff1d0}
+.seal{margin-top:18px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+background:#e3bd62;color:#7a1720;font-size:27px;border:3px solid #f8e5a8}
+.card.open .front{transform:rotateY(-115deg)}
+.hint{margin-top:17px;color:#e6f1e8;font-size:14px}
+.footer{margin-top:22px;font-size:13px;color:#c9dfce}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>🎄 Mi deseo de Navidad 🎄</h1>
+  <p class="sub">Wovenclaus, tengo un deseo que pedirte...</p>
+  <div class="card" id="card" role="button" tabindex="0" aria-label="Abrir carta de Navidad">
+    <section class="inside">
+      <div style="font-size:43px">💌</div>
+      <h2>Querido Wovenclaus:</h2>
+      <p>Esta Navidad quiero pedirte un regalito muy especial.</p>
+      <div class="game">🎮¡GTA VI ULTIMATE EDITION PA PLAY STATION 5!🎮</div>
+      <p>Prometo portarme bien y cuidar mucho mi regalo. Ojalá puedas cumplir este deseo navideño. 🎁</p>
+      <strong>¡Muchas gracias y feliz Navidad! ❤️</strong>
+      <div style="font-size:27px">⭐ 🎄 ❄️</div>
+    </section>
+    <section class="front">
+      <div class="tree">🎄</div>
+      <h2>Para Wovenclous</h2>
+      <p>Tengo un deseo navideño...</p>
+      <div class="seal">✉</div>
+      <p style="margin-top:20px">Toca para abrir</p>
+    </section>
+  </div>
+  <p class="hint">👆 Toca la tarjeta para descubrir mi deseo</p>
+  <p class="footer">✨Hecho con cariño de armando el mas capito ✨</p>
+  <p class="footer">✨Para el mas guapo wovenclous el mejor✨</p>
+</main>
+<script>
+const card=document.getElementById('card');
+function toggleCard(){card.classList.toggle('open')}
+card.addEventListener('click',toggleCard);
+card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleCard()}});
+</script>
+</body>
+</html>
